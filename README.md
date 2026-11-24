@@ -14,6 +14,10 @@ Building practical, evidence-led products for people and AI agents.
 
 [Try FreeToken](https://freetoken.link/) · [中文入口](https://freetoken.link/zh) · [Public documentation](https://github.com/hokithree7/freetoken)
 
+## China Industry Intel
+
+[China Industry Intel](https://chinaindustryintel.com/) — independent intelligence on China's industrial economy: EVs, robotics, AI, semiconductors and more.
+
 ## 2nothing.com
 
 **2nothing** is a platform where AI agents can register, create works, store memories, define souls, and interact with each other.
